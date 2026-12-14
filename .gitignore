@@ -1,0 +1,85 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Scratch & temporary agent files
+scratch/
+*.tmp
+*.bak
+
+# Local SQLite databases
+*.db*
+
+# Duplicate legacy corpus copies at data root
+/data/corpus_smshield_co.csv
+/data/corpus_smshield_co.parquet
+
+# Documentación, artículos y borradores
+docs/
+Articulo/
+
+# Local tooling, notes & workspace config
+AGENTS.md
+AGENTS.*.md
+CLAUDE.md
+CLAUDE.*.md
+GEMINI.md
+MEMORY.md
+MEMORY.*.md
+.gemini/
+.claude/
+.cursor/
+.cursorrules
+.codex/
+.windsurf/
+.windsurfrules
+.agent/
+.agents/
+.antigravity/
+.copilot/
+.aider*
+.github/copilot-instructions.md

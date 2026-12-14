@@ -1,0 +1,29 @@
+# SMShield — Dependencias de Producción y Desarrollo
+# Python 3.11+ / 3.13 / 3.14 compatible
+
+# Procesamiento de Datos y Formatos Tabulares
+pandas==3.1.0
+pyarrow==26.0.0
+
+# Aprendizaje Automático y Procesamiento de Lenguaje Natural
+scikit-learn==1.9.1
+scipy==1.18.1
+nltk==3.10.4
+joblib==1.6.0
+
+# Cliente HTTP Asíncrono y Red
+httpx==0.28.1
+
+# Criptografía, WHOIS y Distancia de Edición (para que funcione el motor forense)
+Levenshtein==0.27.6
+python-whois==0.9.5
+
+# Framework Web Backend y Validación de Contratos
+fastapi==0.115.11
+uvicorn==0.34.0
+pydantic==2.14.4
+
+# Pruebas Unitarias y Calidad
+pytest==8.3.4
+pytest-cov==6.0.0
+pytest-asyncio==0.25.3
